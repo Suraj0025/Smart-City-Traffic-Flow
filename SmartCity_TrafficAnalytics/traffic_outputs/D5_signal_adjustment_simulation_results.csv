@@ -1,0 +1,4 @@
+Metric,Before Signal Adjustment,After Signal Adjustment,Change (%)
+Average Delay (s/veh),150.0,50.0,-66.67
+Junction Capacity (veh/hr),3024.01,3326.42,10.0
+V/C Ratio,0.95,0.86,-9.09
